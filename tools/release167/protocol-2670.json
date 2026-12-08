@@ -1,0 +1,49 @@
+{
+  "format": "mcgateway-protocol-backport-v1",
+  "baseUpstream": "798d8b3a6107359643b525f1c9c3303c020ae09b",
+  "officialProtocolCommit": "985f4463cd46fc90363dbfe26fead946b3523c56",
+  "targetMinecraft": "26.70",
+  "files": [
+    {
+      "path": "core/src/main/java/com/rtm516/mcxboxbroadcast/core/Constants.java",
+      "before": "4f29ec1070ddb07a360d1e4b3bf71d73f07f93b125605c796d19edf98d0c2466",
+      "after": "d5a1ceb018d222d5b759d625a9c2d9350f432c0a28a6a50e01b4f76bf8bf49d3",
+      "replacements": [
+        [
+          "codec.v2225.Bedrock_v2225",
+          "codec.v2259.Bedrock_v2259"
+        ],
+        [
+          "Bedrock_v2225.CODEC",
+          "Bedrock_v2259.CODEC"
+        ]
+      ]
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "before": "bacc07a5bbe0442f09deccc5e0834cb20fd70fdf5831827e6d7a73fedbfb3550",
+      "after": "7fc0e81ff158c098465d3661b16cf88d5d51da05aab83b1c69e54d64c0b1010f",
+      "replacements": [
+        [
+          "3.0.0.Beta15-20261026.210753-2",
+          "3.0.0.Beta15-20261129.211426-8"
+        ],
+        [
+          "2.0.0.CR6-20261026.130552-16",
+          "2.0.0.CR6-20261203.181844-28"
+        ]
+      ]
+    },
+    {
+      "path": "bootstrap/geyser/src/main/resource-templates/extension.yml",
+      "before": "039d45485c52aff4b83910e9c8b881a44d0aef19d25a0ad0d98abc761af33bfb",
+      "after": "264fb4e66c797991adc226d06cd6230bc299d0a818944064c8af7372dc394c94",
+      "replacements": [
+        [
+          "api: \"2.12.1\"",
+          "api: \"2.12.2\""
+        ]
+      ]
+    }
+  ]
+}
