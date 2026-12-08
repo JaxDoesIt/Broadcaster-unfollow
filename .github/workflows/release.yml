@@ -18,6 +18,9 @@ env:
   
 jobs:
   build:
+    # The MCGateway fork publishes reviewed immutable candidates through its own workflow.
+    # Do not auto-publish the fork's historical unpatched core after overlay-only merges.
+    if: ${{ github.repository == 'MCXboxBroadcast/Broadcaster' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v6
